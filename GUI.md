@@ -44,4 +44,4 @@
 
 # References
 
-* `Player`'s `Stats` source code: <https://github.com/Nekompiliuoja/Champions-of-the-Realm/blob/main/Scenes/Actors/Stats.cs>
+* Player Stats source code: <https://github.com/Nekompiliuoja/Champions-of-the-Realm/blob/main/Scenes/Actors/Stats.cs>
