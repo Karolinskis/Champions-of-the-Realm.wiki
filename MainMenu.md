@@ -1,5 +1,7 @@
 `Menu` - user interface which allows the user to start a new game, load an existing one or change settings.
 
+![image](https://user-images.githubusercontent.com/55763781/224837197-f73e3216-b20e-42ea-9f72-55a65c22fd70.png)
+
 # Properties
 
 * `settingsScene` - A `PackedScene` type object that contains the `Settings` scene.
