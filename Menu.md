@@ -2,7 +2,7 @@
 
 # Properties
 
-* `settingsScene` - A `PackedScene` type object that contains the `Settings` scene which allows the user to change games settings.
+* `settingsScene` - A `PackedScene` type object that contains the `Settings` scene.
 
 # Methods
 
