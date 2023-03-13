@@ -1,3 +1,5 @@
+The troop AI can be a friendly or an enemy to the player, depending on the AI's team.
+
 # States
 The AI is split in two three distinct States
 ```csharp
