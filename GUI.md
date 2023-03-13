@@ -1,5 +1,7 @@
 `GUI` - graphical user interface - contains a user-friendly way to see continuously updating information about the player and in-game progression.
 
+![image](https://user-images.githubusercontent.com/45391480/224817299-3b762e89-60c5-4cd6-9528-68b25fcea661.png)
+
 # Properties
 
 * `healthBar` - A `ProgressBar` type object that contains the information about the `Player`'s health
