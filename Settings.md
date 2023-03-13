@@ -38,7 +38,7 @@
 
 ### ResolutionDropDownItemSelected(long index)
 
-`ResolutionDropDownItemSelected(long index)` - Changes the window size to the selected resolution.
+`ResolutionDropDownItemSelected(long index)` - Changes the window size to the selected resolution from `resolutionMenu`.
 
 ### ButtonBackPressed()
 
