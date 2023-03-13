@@ -26,6 +26,11 @@
 
 `ButtonQuitPressed()` - exits the game upon pressing `Quit` button.
 
+# Inheritance
+
+The `MainMenu` class is a derived class of the `Control` class from Godot game engine.
+
+
 # References
 
 * Settings source code: <https://github.com/Nekompiliuoja/Champions-of-the-Realm/blob/main/Scenes/UI/Menus/Settings/Settings.cs>
