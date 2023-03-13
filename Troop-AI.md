@@ -20,6 +20,7 @@ These areas represent the detection and attack areas of the character, respectiv
 * The attack zone is an area where the character can execute attacks on enemies that are within range.
 
 ## Methods
+### _Ready()
 The `_Ready()` method is called when the node enters the scene tree for the first time. It initializes the parent and `detectionZone` and `attackZone` member variables.
 
 ### _PhysicsProcess()
