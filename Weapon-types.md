@@ -18,7 +18,7 @@ Melee is a class that extends the Weapon class. It is designed to handle the beh
 * `Area2dBodyEntered()`: A method which is called when the weapon's `collisionShape` enters the collision area of another object. It checks if the object is an `Actor` with a different team than the player and delivers damage to it if appropriate.
 * `StartCooldown()`: A method which starts the cool-down timer for the weapon.
 * `CooldownTimerTimeout()`: A method which starts the cooldown timer for the weapon.
-* `CooldownTimerTimeout(): A method which is called when the `cooldownTimer` reaches zero. It resets the `isDelivered` flag and re-enables the wepaon's `collisionShape'.
+* `CooldownTimerTimeout()`: A method which is called when the `cooldownTimer` reaches zero. It resets the `isDelivered` flag and re-enables the wepaon's `collisionShape`.
 
 ## Usage
 To use the Melee class in a Godot project, first create a new node and attach a script to it. In the script, extend the `Melee` class and override any of its methods as necessary to define the behavior of the weapon.
