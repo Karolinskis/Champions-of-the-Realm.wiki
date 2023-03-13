@@ -2,19 +2,19 @@ _Currently there's only the Melee class, but later in development there will be 
 
 The Melee class model looks like a medieval soldier. There are basic animations for the character: idle stance, movement, attacking. Idle stance animations are intended for the moment when the player is standing still in one place. Movement animations consist of the following animations: moving left, right, down and up. Attacking animations consist of the following animations: attacking the enemy towards the player, attacking the enemy from the left and right sides. 
 
-Example of the idle stance animations:
+Example of the idle stance animations:   
 ![Player_Idle_Front](https://user-images.githubusercontent.com/35394740/224848102-afb9e1e3-7fe3-4245-9bf2-2459d38c68ec.gif)
 ![Player_Idle_Back](https://user-images.githubusercontent.com/35394740/224848133-dbc07963-6e81-4c1b-8679-123f751e1bfa.gif)
 ![Player_Idle_Side_Left](https://user-images.githubusercontent.com/35394740/224848150-fa9c8f35-9213-4097-96ad-ffa240b64225.gif)
 ![Player_Idle_Side_Right](https://user-images.githubusercontent.com/35394740/224848177-fa22d84f-0529-4169-bfe5-cbf2ebb3348d.gif)
 
-Example of the movement animations:
+Example of the movement animations:  
 ![Main_Front_Walk](https://user-images.githubusercontent.com/35394740/224848320-54c518ff-94c9-402b-9bb7-a28117bd2a18.gif)
 ![Player_Back_Walk](https://user-images.githubusercontent.com/35394740/224848341-60f74e09-61ce-49e7-9dba-c69ab9f0a951.gif)
 ![Main_Left_Walk](https://user-images.githubusercontent.com/35394740/224848374-dc4215c8-d1ac-4127-bb2f-0b31e9f6c7ab.gif)
 ![Main_Right_Walk](https://user-images.githubusercontent.com/35394740/224848391-e6d8f0ea-5c16-4288-98d3-62b103ca33f7.gif)
 
-Example of the attack animations:
+Example of the attack animations:  
 ![Main_Attack_Front](https://user-images.githubusercontent.com/35394740/224848593-da3f69e3-4ba4-4fb1-87f1-07bc15f5d140.gif)
 ![Main_Back_Attack](https://user-images.githubusercontent.com/35394740/224848605-8aedbd30-49e2-47db-8913-bbd724f92536.gif)
 ![Main_Left_Attack](https://user-images.githubusercontent.com/35394740/224848631-fde8320c-effd-4caf-9920-600edc1c25d9.gif)
