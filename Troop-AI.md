@@ -18,8 +18,8 @@ public enum State
 ![AI detection areas](https://i.imgur.com/Xqt5yFh.png)
 The enemy AI is split in to two distinct areas called: `DetectionArea` and `AttackArea`.
 These areas represent the detection and attack areas of the character, respectively.
-* The detection zone is an area where the character can detect nearby enemies.
-* The attack zone is an area where the character can execute attacks on enemies that are within range.
+* The outer circle is the detection zone where the character can detect nearby enemies.
+* The inner circle is the attack zone where the character can execute attacks on enemies that are within range.
 
 ## Methods
 ### _Ready()
