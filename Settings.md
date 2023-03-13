@@ -5,6 +5,7 @@
 * `musicBus` - A `int` type variable that contains the index of the audio bus `Music`.
 * `sfxBus` - A `int` type variable that contains the index of the audio bus `SFX`.
 * `resolutionMenu` - A `OptionButton` type object that works as a dropdown menu which allows the selection of resolution.
+* `Resolutions` - A `Dictionary<string,Vector2I>` type object that contains all the selectable resolutions.
 
 # Methods
 
@@ -30,7 +31,7 @@
 
 ### AddItems()
 
-`AddItems()` - Method that adds resolution entries to the dropdown menu `resolutionMenu` from `Dictionary` `Resolutions`.
+`AddItems()` - Method that adds resolution entries to `resolutionMenu` from `Dictionary` `Resolutions`.
 
 ### setStartResolution()
 
