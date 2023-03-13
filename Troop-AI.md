@@ -40,3 +40,6 @@ The `DetectionAreaBodyExited()` method is called when another actor exits the de
 
 ### AttackAreaBodyEntered()
 The `AttackAreaBodyEntered()` method is called when another actor enters the attack zone of the character. If the entered actor is not in the same team as the character and the character is not in the `Attack` state, the method sets the entered actor as the target and changes the state to `Attack`.
+
+# References
+* Melee AI source code: <https://github.com/Nekompiliuoja/Champions-of-the-Realm/blob/main/Scenes/Actors/Troops/MeleeAI.cs>
