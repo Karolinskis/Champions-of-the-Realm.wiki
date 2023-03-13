@@ -20,7 +20,7 @@
 
 ### ButtonSettingsPressed()
 
-`ButtonSettingsPressed()` - loads scene `Settings` upon pressing button `Settings`.
+`ButtonSettingsPressed()` - loads scene `Settings` upon pressing `Settings` button.
 
 ### ButtonQuitPressed()
 
