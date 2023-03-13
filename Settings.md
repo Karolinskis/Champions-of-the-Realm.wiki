@@ -1,5 +1,7 @@
 `Settings` - interface which allows the user to change settings such as music and sound effect volume aswell as resolution settings.
 
+![image](https://user-images.githubusercontent.com/55763781/224837470-58015976-626e-47b0-9da6-d084ffb22395.png)
+
 # Properties
 
 * `musicBus` - A `int` type variable that contains the index of the audio bus `Music`.
