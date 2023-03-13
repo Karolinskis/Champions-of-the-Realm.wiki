@@ -1,0 +1,22 @@
+`Actor` is a class for implementing basic actor functionality. This class inherits from `CharacterBody2D` and provides methods for handling received damage, knock-back, and death. `Actor` also has methods for getting and setting the actor`s team, as well as getting the actor`s velocity towards a certain location and rotating the actor towards a certain location.
+
+## Properties
+* `Stats` - A property of type `Stats` that gets and sets the actor's stats.
+* `team` - A protected property of type `Team` that gets and sets the actor's team.
+* `collisionShape` - A protected property of type `CollisionShape2D` that represents the actor's collision shape.
+* `direction` - A private property of type `Vector2` that represents the actor's direction of movement.
+* `knockBack` - A private property of type `vector2` that represents the actor's knock-back vector.
+
+## Mehods
+* `_Ready()` - This method is called when the node is ready. It initializes the actor's `Stats`, `team`, and `collisionShape` properties.
+* `_PhysicsProcess(delta)` - This method is called every physics frame. It sets the actor's velocity based on its Stats and direction, and applies knockback. It then calls `MoveAndSlide()` to move the actor.
+* `HandleHit(baseDamage, impactPosition)` - This method is called when the actor receives damage. It should be implemented in a derived class. It takes the amount of damage received and the position of the impact as arguments.
+* `Die()` - This method is called when the actor dies. It should be implemented in a derived class.
+* `HandleKnockback(amount, impactPosition)` - This method is called when the actor receives knockback. It sets the actor's `knockBack` vector based on the amount of knockback received and the position of the impact.
+* `GetTeam()` - This method returns the actor's `team` property.
+* `VelocityToward(location)` - This method returns the actor's velocity vector towards a certain location.
+* `RotateToward(location)` - This method for handling actor rotation towards a certain location.
+* `RotateTowardLerp(Vector2 location)` - an old implementation for handling actor rotation towards a certian location.
+
+## Inheritance
+The `Actor` class is a derived class of the `CharacterBody2D` class in the Godot game engine.
