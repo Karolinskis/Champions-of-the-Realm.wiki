@@ -34,7 +34,7 @@
 
 ### setStartResolution()
 
-`setStartResolution()` - Selects the starting resolution from the dropdown menu.
+`setStartResolution()` - Selects the starting resolution from the `resolutionMenu`.
 
 ### ResolutionDropDownItemSelected(long index)
 
