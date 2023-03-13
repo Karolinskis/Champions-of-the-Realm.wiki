@@ -20,11 +20,11 @@
 
 ### ButtonSettingsPressed()
 
-`ButtonSettingsPressed()` - loads scene `settingsScene` that allows the user to change games settings such as audio or resolution when user presses `Settings` button.
+`ButtonSettingsPressed()` - loads scene `Settings` upon pressing button `Settings`.
 
 ### ButtonQuitPressed()
 
-`ButtonQuitPressed()` - exits the game when button `Quit` is pressed.
+`ButtonQuitPressed()` - exits the game upon pressing `Quit` button.
 
 # References
 
