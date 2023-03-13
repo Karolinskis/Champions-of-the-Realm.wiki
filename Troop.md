@@ -1,5 +1,28 @@
 The troop AI can be a friendly or an enemy to the player, depending on the AI's team.
 
+The first troop AI model is an enemy. There will be several enemy classes, but for now there is only melee class.
+
+The Melee class model looks like a skeleton of an ancient rogue nomad. There are basic animations for the character: idle stance, movement, attacking. Idle stance animations are intended for the moment when the enemy is standing still in one place. Movement animations consist of the following animations: moving left, right, down and up. Attacking animations consist of the following animations: attacking the player towards the enemy, attacking the player from the left and right sides.
+
+Example of the idle stance:
+![Enemy_Idle_Front](https://user-images.githubusercontent.com/35394740/224849733-0a5a542c-6840-466d-aca7-86c975210f5a.gif)
+![Enemy_Idle_Back](https://user-images.githubusercontent.com/35394740/224849796-43aa49e7-29b8-47c5-b3a4-e1a924eb3765.gif)
+![Enemy_Idle_Left](https://user-images.githubusercontent.com/35394740/224849816-a11e05d7-77ea-4161-b1cf-4c3a62909cb9.gif)
+![Enemy_Idle_Right](https://user-images.githubusercontent.com/35394740/224849840-d391991a-d563-4429-b29d-bc6d76e5113b.gif)
+
+Example of the movement animations:
+![Enemy_Front_Walk](https://user-images.githubusercontent.com/35394740/224850004-3d5883d5-0cfa-476a-9a2e-2a2cc9485a48.gif)
+![Enemy_Walk_Back](https://user-images.githubusercontent.com/35394740/224850041-dc015126-b123-4bf1-a8b9-16d5777164b5.gif)
+![Enemy_Walk_Left](https://user-images.githubusercontent.com/35394740/224850057-521f1649-92d7-4514-89cd-2f36b48b3fdf.gif)
+![Enemy_Walk_Right](https://user-images.githubusercontent.com/35394740/224850074-7d76cece-c22f-472b-9f48-736fe1b79d3d.gif)
+
+Example of the attacking animations:
+![Enemy_Front_Attack](https://user-images.githubusercontent.com/35394740/224850144-27604551-2614-4f74-99a7-43a81455e190.gif)
+![Enemy_Back_Attack](https://user-images.githubusercontent.com/35394740/224850164-5cc64b3c-a513-4d06-81dd-c6fd1bd2af1f.gif)
+![Enemy_Left_Attack](https://user-images.githubusercontent.com/35394740/224850186-f8db69a7-4792-40df-800e-86c883a720ae.gif)
+![Enemy_attack_Right](https://user-images.githubusercontent.com/35394740/224850667-1a30875f-4974-4b79-9447-1d57940eae86.gif)
+
+
 # States
 The AI is split in two three distinct States
 ```csharp
