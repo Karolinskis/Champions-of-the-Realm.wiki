@@ -57,3 +57,7 @@ stats.Speed = 400.0f;
 ```
 
 It's also possible to expose the properties of the `Stats` class to the editor using the `Export` attribute. In the provided code, the `Health`, `MaxHealth`, `DamageMultiplier`, `Armour`, `Speed` and `Gold` properties re all exported, which allows you to modify their values directly in the editor.
+
+# References
+* Actor source code: <https://github.com/Nekompiliuoja/Champions-of-the-Realm/blob/main/Scenes/Actors/Actor.cs>
+* Stats source code: <https://github.com/Nekompiliuoja/Champions-of-the-Realm/blob/main/Scenes/Actors/Stats.cs>
