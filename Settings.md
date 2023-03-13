@@ -44,3 +44,7 @@
 ### ButtonBackPressed()
 
 `ButtonBackPressed` - returns to the previous scene.
+
+# Inheritance
+
+The `Settings` class is a derived class of the `Control` class from Godot game engine.
