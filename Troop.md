@@ -23,6 +23,28 @@ Example of the attacking animations:
 ![Enemy_attack_Right](https://user-images.githubusercontent.com/35394740/224850667-1a30875f-4974-4b79-9447-1d57940eae86.gif)
 
 
+The Heavy class model looks like a soldier with full metal plate armor and an axe. There are basic animations for the character: idle stance, movement, attacking. Idle stance animations are intended for the moment when the enemy is standing still in one place. Movement animations consist of the following animations: moving left, right, down and up. Attacking animations consist of the following animations: attacking the player towards the enemy, attacking the player from the left and right sides.
+
+Example of the idle stance:
+![HeavyIdleFront1](https://user-images.githubusercontent.com/35394740/228005605-eac16396-1e1b-4ca9-b05e-ac39332abfc0.gif)
+![HeavyIdleBack1](https://user-images.githubusercontent.com/35394740/228005970-09b818f5-18f1-429d-bcf3-1e257d5f8876.gif)
+![HeavyIdleLeft1](https://user-images.githubusercontent.com/35394740/228006347-a79607d2-bca3-400a-958a-bfabaa6689b7.gif)
+![HeavyIdleRight1](https://user-images.githubusercontent.com/35394740/228006615-3be14145-3662-4638-8c9e-33d27c0672b4.gif)
+
+Example of the movement animations:
+![HeavyWalkFront1](https://user-images.githubusercontent.com/35394740/228007149-724986bd-a7d6-45c7-a841-f85ba28a9553.gif)
+![HeavyWalkBack1](https://user-images.githubusercontent.com/35394740/228007320-9ba86d3e-572a-4f4e-8d83-1515c1d64124.gif)
+![HeavyWalkLeft1](https://user-images.githubusercontent.com/35394740/228007540-87ff1b7d-8cd6-4548-9b1a-4de44f3e57d0.gif)
+![HeavyWalkRight1](https://user-images.githubusercontent.com/35394740/228007862-4766616c-f64b-4ce9-bb27-9867cd6b2972.gif)
+
+Example of the attacking animations:
+![HeavyAttackFront1](https://user-images.githubusercontent.com/35394740/228008391-c15e3d89-e8bc-4bcc-bf54-aa2f5f22c3c5.gif)
+![HeavyAttackBack1](https://user-images.githubusercontent.com/35394740/228008594-60bad38b-c352-412c-bfa6-bd62b7c5f959.gif)
+![HeavyAttackLeft1](https://user-images.githubusercontent.com/35394740/228008844-8be65f69-b725-4c13-bbe4-12224c483ef4.gif)
+![HeavyAttackRight1](https://user-images.githubusercontent.com/35394740/228009003-8175717a-f14e-4065-97d7-8a7392cb23c7.gif)
+
+
+
 # States
 The AI is split in two three distinct States
 ```csharp
